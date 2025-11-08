@@ -1,0 +1,21 @@
+{
+  "name": "my-auth-api",
+  "version": "1.0.0",
+  "description": "Simple signup/login API using Node, Express-like handlers, Mongoose for MongoDB Atlas, deployed to Vercel",
+  "main": "index.js",
+  "scripts": {
+    "start": "vercel dev",
+    "test": "echo \"no tests\""
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.7"
+  },
+  "devDependencies": {
+    "dotenv": "^16.6.1",
+    "vercel": "^35.0.0"
+  }
+}
